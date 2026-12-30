@@ -1,8 +1,10 @@
-<a href="https://aymenjallouli.dev"><img src="./assets/banner.png" alt="Aymen Jallouli, Full Stack AI Engineer. I put AI into real products." width="100%"></a>
+<a href="https://aymenjallouli.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/name-still.webp"><img src="./assets/name-3d.webp" alt="Aymen Jallouli in 3D letters. Full Stack AI Engineer. I put AI into real products." width="100%"></picture></a>
 
 I'm a full stack engineer in Tunisia. I work with a product team in Berlin on AI products, build my own SaaS, [Pipeluma](https://pipeluma.com), and take on freelance projects.
 
 **[Portfolio](https://aymenjallouli.dev)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/aymen-jallouli-713534254/)** &nbsp;·&nbsp; **[Email](mailto:aymen.jallouli@esprit.tn)** &nbsp;·&nbsp; **[CV (PDF)](https://aymenjallouli.dev/assets/Aymen_Jallouli_CV_EN.pdf)**
+
+<a href="https://aymenjallouli.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/ring-still.webp"><img src="./assets/ring-3d.webp" alt="A turning 3D ring of screens showing my projects" width="100%"></picture></a>
 
 ## Products
 
