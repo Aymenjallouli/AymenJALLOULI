@@ -60,13 +60,13 @@ I'm a full stack engineer in Tunisia. I work with a product team in Berlin on AI
 <td width="50%" valign="top">
 <a href="https://mlika-rental.vercel.app"><img src="./assets/mlika.webp" alt="Mlik'A car rental home page" width="100%"></a>
 <h3><a href="https://mlika-rental.vercel.app">Mlik'A</a></h3>
-<p>Car rental with online booking, an AI concierge and Telegram alerts for the owner. <a href="https://github.com/Aymenjallouli/MlikRentCar">Source</a></p>
+<p>Car rental with online booking, an AI concierge and Telegram alerts for the owner.</p>
 <sub>Next.js, TypeScript, Tailwind CSS</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://zontes-site.vercel.app"><img src="./assets/zontes.webp" alt="Zontes 368 G product page" width="100%"></a>
 <h3><a href="https://zontes-site.vercel.app">Zontes 368 G Tunisia</a></h3>
-<p>Scooter showcase with a colour picker, 360° gallery and engine sound. <a href="https://github.com/Aymenjallouli/Zontes368G_Tunisie">Source</a></p>
+<p>Scooter showcase with a colour picker, 360° gallery and engine sound.</p>
 <sub>React, TypeScript, Vite</sub>
 </td>
 </tr>
