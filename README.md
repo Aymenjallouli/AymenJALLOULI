@@ -1,231 +1,84 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<a href="https://aymenjallouli.dev"><img src="./assets/banner.png" alt="Aymen Jallouli, Full Stack AI Engineer. I put AI into real products." width="100%"></a>
 
-<a href="https://aymenjallouli.dev/">
-  <img src="./assets/banner.svg" alt="Aymen Jallouli — Software Engineer & Full-Stack Developer" width="100%" />
-</a>
+I'm a full stack engineer in Tunisia. I work with a product team in Berlin on AI products, build my own SaaS, [Pipeluma](https://pipeluma.com), and take on freelance projects.
 
-<p align="center">
-  <a href="https://aymenjallouli.dev/"><img src="https://img.shields.io/badge/Portfolio-aymenjallouli.dev-38B2AC?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B1120" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/aymen-jallouli-713534254/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1120" alt="LinkedIn" /></a>
-  <a href="mailto:aymen.jallouli@esprit.tn"><img src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1120" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Freelance-Available-22C55E?style=for-the-badge&labelColor=0B1120" alt="Available for freelance" />
-</p>
+**[Portfolio](https://aymenjallouli.dev)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/aymen-jallouli-713534254/)** &nbsp;·&nbsp; **[Email](mailto:aymen.jallouli@esprit.tn)** &nbsp;·&nbsp; **[CV (PDF)](https://aymenjallouli.dev/assets/Aymen_Jallouli_CV_EN.pdf)**
 
-<br>
-
-<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
-
-## About
-
-I'm a **software engineer and full-stack developer**, working with clients and teams as a
-freelancer. I build web applications end to end — from the data model and the API to the
-interface people actually use, and the pipeline that ships it safely.
-
-What I care about is software that holds up after launch: readable code, sensible architecture,
-interfaces that feel effortless, and delivery that doesn't depend on someone remembering the
-right command. The part I enjoy most is the whole path — a rough idea on a call, then a product
-in production.
-
-**Focus** &nbsp;·&nbsp; Web applications, APIs, and product development — from first sketch to deployment<br>
-**Stack** &nbsp;·&nbsp; TypeScript, Java, Python, PHP — React and Angular on the front, Node, Spring, Django and Laravel behind them<br>
-**Background** &nbsp;·&nbsp; Software engineering at ESPRIT, Tunisia<br>
-**Right now** &nbsp;·&nbsp; Going deeper on system design, testing discipline, and putting applied ML into real products<br>
-**Elsewhere** &nbsp;·&nbsp; Portfolio and case studies at **[aymenjallouli.dev](https://aymenjallouli.dev/)**
-
-<br>
-
-<!-- ═══════════════════════════ SERVICES ═══════════════════════════ -->
-
-## What I Do
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### Product Interfaces
-
-Responsive, accessible front-ends built on React and Angular. Component systems that stay
-consistent as the product grows, with attention to performance and real user experience.
-
-</td>
-<td width="33%" valign="top">
-
-### APIs & Backends
-
-REST services, authentication, data modelling, and integrations — designed around clear
-contracts, sensible boundaries, and databases that stay fast under real load.
-
-</td>
-<td width="33%" valign="top">
-
-### Delivery & Quality
-
-Automated testing, code quality gates, containerized environments, and CI/CD so releases
-are routine rather than an event — plus monitoring once it's live.
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<!-- ═══════════════════════════ STACK ═══════════════════════════ -->
-
-## Tech Stack
-
-<table align="center">
-  <tr>
-    <td align="right" width="130"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,java,python,php,c&theme=dark" height="42" alt="TypeScript, JavaScript, Java, Python, PHP, C" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,angular,tailwind,html,css&theme=dark" height="42" alt="React, Angular, Tailwind CSS, HTML, CSS" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,spring,django,flask,laravel,symfony&theme=dark" height="42" alt="Node.js, Express, Spring Boot, Django, Flask, Laravel, Symfony" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" height="42" alt="PostgreSQL, MySQL, MongoDB, Redis" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Tooling & Delivery</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,docker,githubactions,jenkins,linux,nginx&theme=dark" height="42" alt="Git, Docker, GitHub Actions, Jenkins, Linux, Nginx" /></td>
-  </tr>
-</table>
-
-<details>
-<summary><b>More detail on tooling</b></summary>
-
-<br>
-
-| Area | Tools |
-|:--|:--|
-| **Testing & Quality** | JUnit · Mockito · ESLint · SonarQube |
-| **Architecture** | REST APIs · Authentication & authorization · Modular and service-based design |
-| **Data & ML** | Pandas · NumPy · Scikit-learn · XGBoost |
-| **Monitoring** | Prometheus · Grafana |
-| **Deployment** | Vercel · Render · Docker Compose · Nexus |
-
-</details>
-
-<br>
-
-<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
-
-## Selected Work
+## Products
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### [Parkini →](https://github.com/PiDev-2025/Parkini)
-
-**Parking management platform.** A complete web product — search, booking, and reservation
-management for drivers, with an operator back-office and an automated delivery pipeline
-behind it.
-
-<img src="https://skillicons.dev/icons?i=react,express,mongodb,docker,jenkins,grafana&theme=dark" height="34" alt="React, Express, MongoDB, Docker, Jenkins, Grafana" />
-
-<a href="https://github.com/PiDev-2025/Parkini"><img src="https://img.shields.io/badge/Source-0B1120?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
-<a href="https://front-end-front-office.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-38B2AC?style=flat-square&logoColor=white" alt="Live demo" /></a>
-
+<a href="https://pipeluma.com"><img src="./assets/pipeluma.webp" alt="Pipeluma home page" width="100%"></a>
+<h3><a href="https://pipeluma.com">Pipeluma</a></h3>
+<p>My own SaaS, in open beta. It finds companies with a recent reason to buy, checks the decision maker's email address and drafts the first message.</p>
+<sub>Next.js, Hono, PostgreSQL, Docker</sub>
 </td>
 <td width="50%" valign="top">
-
-### [AI Smart Dashboard →](https://github.com/Aymenjallouli/Ai-Dashboard-Ml)
-
-**Predictive analytics dashboard.** Machine-learning models forecast demand and availability,
-served through a Python API and turned into an interactive React interface that non-technical
-users can read at a glance.
-
-<img src="https://skillicons.dev/icons?i=react,flask,python,sklearn,js&theme=dark" height="34" alt="React, Flask, Python, Scikit-learn, JavaScript" />
-
-<a href="https://github.com/Aymenjallouli/Ai-Dashboard-Ml"><img src="https://img.shields.io/badge/Source-0B1120?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
-<a href="https://parkini-smart-dashboard.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-38B2AC?style=flat-square&logoColor=white" alt="Live demo" /></a>
-
+<a href="https://github.com/Aymenjallouli/jobfinder"><img src="./assets/jobfinder.webp" alt="Jobfinder inbox with scored job posts" width="100%"></a>
+<h3><a href="https://github.com/Aymenjallouli/jobfinder">Jobfinder</a></h3>
+<p>Open source and self-hosted. It scores fresh job posts against your CV and saves a draft email. You press send.</p>
+<sub>Node.js, Docker, Claude or any OpenAI-compatible API</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### [Restaurant Ordering Platform →](https://github.com/Application-Web-Distribution-Project/Application_Web_Distibue)
-
-**Order management web application.** Angular front-end over a Java service layer, with orders,
-menus, and users split into independent modules behind a single API entry point.
-
-<img src="https://skillicons.dev/icons?i=angular,spring,java,ts,mysql&theme=dark" height="34" alt="Angular, Spring Boot, Java, TypeScript, MySQL" />
-
-<a href="https://github.com/Application-Web-Distribution-Project/Application_Web_Distibue"><img src="https://img.shields.io/badge/Source-0B1120?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
-
+<a href="https://li-fe.ai/en"><img src="./assets/life-ai.webp" alt="li-fe.ai home page" width="100%"></a>
+<h3><a href="https://li-fe.ai/en">li-fe.ai</a></h3>
+<p>Live video conversations with AI life advisers who remember earlier sessions. A Persohap GmbH product.</p>
+<sub>React, FastAPI, PostgreSQL, AWS</sub>
 </td>
 <td width="50%" valign="top">
-
-### [Automated Delivery Pipeline →](https://github.com/marwaniiwael18/DEVOPS-Project/tree/Aymenjallouli_4twin3_thunder)
-
-**Build, test, and release automation.** Every commit runs the test suite and static analysis,
-publishes a versioned artifact, and deploys a container — with dashboards covering the result.
-
-<img src="https://skillicons.dev/icons?i=jenkins,docker,maven,grafana,linux&theme=dark" height="34" alt="Jenkins, Docker, Maven, Grafana, Linux" />
-
-<a href="https://github.com/marwaniiwael18/DEVOPS-Project/tree/Aymenjallouli_4twin3_thunder"><img src="https://img.shields.io/badge/Source-0B1120?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
-
+<a href="https://persohap.com/en"><img src="./assets/persohap.webp" alt="Persohap home page" width="100%"></a>
+<h3><a href="https://persohap.com/en">Persohap</a></h3>
+<p>An AI platform for recruiting, onboarding, learning and performance reviews, with live avatar interviews.</p>
+<sub>React, Next.js, FastAPI, AWS</sub>
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <a href="https://aymenjallouli.dev/"><b>See the full portfolio and case studies on aymenjallouli.dev →</b></a>
-</p>
+## Client work
 
-<br>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://arcadibatiment.com"><img src="./assets/arcadi.webp" alt="ARCADI BÂTIMENT home page" width="100%"></a>
+<h3><a href="https://arcadibatiment.com">ARCADI BÂTIMENT</a></h3>
+<p>Bilingual site for a structural engineering firm near Paris.</p>
+<sub>Astro, TypeScript, GSAP, MapLibre</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://aziz-souai.vercel.app"><img src="./assets/aziz-souai.webp" alt="Aziz Souai portfolio home page" width="100%"></a>
+<h3><a href="https://aziz-souai.vercel.app">Aziz Souai</a></h3>
+<p>Filmmaker's portfolio with a 3D camera and a wall of films.</p>
+<sub>Three.js, WebGL, JavaScript</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mlika-rental.vercel.app"><img src="./assets/mlika.webp" alt="Mlik'A car rental home page" width="100%"></a>
+<h3><a href="https://mlika-rental.vercel.app">Mlik'A</a></h3>
+<p>Car rental with online booking, an AI concierge and Telegram alerts for the owner. <a href="https://github.com/Aymenjallouli/MlikRentCar">Source</a></p>
+<sub>Next.js, TypeScript, Tailwind CSS</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://zontes-site.vercel.app"><img src="./assets/zontes.webp" alt="Zontes 368 G product page" width="100%"></a>
+<h3><a href="https://zontes-site.vercel.app">Zontes 368 G Tunisia</a></h3>
+<p>Scooter showcase with a colour picker, 360° gallery and engine sound. <a href="https://github.com/Aymenjallouli/Zontes368G_Tunisie">Source</a></p>
+<sub>React, TypeScript, Vite</sub>
+</td>
+</tr>
+</table>
 
-<!-- ═══════════════════════════ HOW I WORK ═══════════════════════════ -->
-
-## How I Work
+## What I work with
 
 | | |
 |:--|:--|
-| **Clear scope first** | We agree on what's being built and what "done" looks like before code starts. |
-| **Ship in increments** | Working software early and often, so feedback arrives while it's still cheap to act on. |
-| **Code you can keep** | Documented, tested, and structured so another developer can pick it up without you. |
-| **Straight communication** | Regular updates, honest estimates, and early warning when something changes. |
+| **AI** | Claude on Amazon Bedrock, RAG and vector search, agents, live avatars |
+| **Frontend** | TypeScript, React, Next.js, Tailwind CSS |
+| **Backend** | Python, FastAPI, Node.js, Spring Boot, WebSockets |
+| **Data and cloud** | PostgreSQL, MongoDB, Redis, AWS, Docker, Terraform, GitHub Actions |
 
-<br>
+Software engineering degree from ESPRIT, 2026. AWS Academy Cloud Foundations and Apollo Graph Developer Professional certified.
 
-<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
-
-## GitHub Activity
-
-<p align="center">
-  <a href="https://github.com/Aymenjallouli?tab=repositories"><img src="https://img.shields.io/github/followers/Aymenjallouli?style=for-the-badge&logo=github&logoColor=white&color=38B2AC&labelColor=0B1120&label=Followers" alt="Followers" /></a>
-  <a href="https://github.com/Aymenjallouli?tab=stars"><img src="https://img.shields.io/github/stars/Aymenjallouli?style=for-the-badge&logo=github&logoColor=white&color=4F46E5&labelColor=0B1120&label=Total%20Stars" alt="Total stars" /></a>
-  <a href="https://aymenjallouli.dev/"><img src="https://img.shields.io/badge/Open_to-Freelance_work-22C55E?style=for-the-badge&labelColor=0B1120" alt="Open to freelance work" /></a>
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aymenjallouli&theme=github_dark" alt="Most used languages" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aymenjallouli&theme=github_dark" alt="Most committed languages" />
-</p>
-
-<br>
-
-<!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
-
-## Let's Work Together
-
-I'm available for **freelance projects and contract work** — new products, rebuilds, feature
-delivery on an existing codebase, or a second pair of hands on a team that's behind.
-
-If you have something in mind, tell me the problem and I'll tell you honestly whether I'm the
-right person for it.
-
-<p align="center">
-  <a href="https://aymenjallouli.dev/"><img src="https://img.shields.io/badge/Visit_my_Portfolio-38B2AC?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B1120" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/aymen-jallouli-713534254/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1120" alt="LinkedIn" /></a>
-  <a href="mailto:aymen.jallouli@esprit.tn"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1120" alt="Email" /></a>
-</p>
-
-<p align="center"><sub><i>Build it right, ship it early, keep it maintainable.</i></sub></p>
+**Have a project or a role in mind?** [Write to me](mailto:aymen.jallouli@esprit.tn) or [see the full portfolio](https://aymenjallouli.dev).
