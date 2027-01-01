@@ -2,7 +2,7 @@
 
 I'm an AI software engineer in Tunisia. I work with a product team in Berlin on AI products, build my own SaaS, [Pipeluma](https://pipeluma.com), and take on freelance projects.
 
-**[Portfolio](https://aymenjallouli.dev)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/aymen-jallouli-713534254/)** &nbsp;·&nbsp; **[Email](mailto:aymen.jallouli@esprit.tn)** &nbsp;·&nbsp; **[CV (PDF)](https://aymenjallouli.dev/assets/Aymen_Jallouli_CV_EN.pdf)**
+**[Portfolio](https://aymenjallouli.dev)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/aymen-jallouli-713534254/)** &nbsp;·&nbsp; **[Email](mailto:jallouliaymen97@gmail.com)** &nbsp;·&nbsp; **[CV (PDF)](https://aymenjallouli.dev/assets/Aymen_Jallouli_CV_EN.pdf)**
 
 <a href="https://aymenjallouli.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/ring-still.webp"><img src="./assets/ring-3d.webp" alt="A turning 3D ring of screens showing my projects" width="100%"></picture></a>
 
@@ -83,4 +83,4 @@ I'm an AI software engineer in Tunisia. I work with a product team in Berlin on 
 
 National engineering degree in computer science from ESPRIT, 2026. AWS Academy Cloud Foundations and Apollo Graph Developer Professional certified.
 
-**Have a project or a role in mind?** [Write to me](mailto:aymen.jallouli@esprit.tn) or [see the full portfolio](https://aymenjallouli.dev).
+**Have a project or a role in mind?** [Write to me](mailto:jallouliaymen97@gmail.com) or [see the full portfolio](https://aymenjallouli.dev).
