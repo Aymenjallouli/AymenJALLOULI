@@ -1,86 +1,40 @@
-<a href="https://aymenjallouli.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/name-still.webp"><img src="./assets/name-3d.webp" alt="Aymen Jallouli in 3D letters. AI Software Engineer. I put AI into real products." width="100%"></picture></a>
+<a href="https://aymenjallouli.dev"><img src="./assets/banner.svg" alt="Aymen Jallouli, AI Software Engineer. AI products, built end to end." width="100%"></a>
 
-I'm an AI software engineer in Tunisia. I work with a product team in Berlin on AI products, build my own SaaS, [Pipeluma](https://pipeluma.com), and take on freelance projects.
+I build AI products, from the interface to the cloud. I work fully remote with a product team in Berlin, and in my own time I design and launch my own products.
 
-**[Portfolio](https://aymenjallouli.dev)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/aymen-jallouli-713534254/)** &nbsp;·&nbsp; **[Email](mailto:jallouliaymen97@gmail.com)** &nbsp;·&nbsp; **[CV (PDF)](https://aymenjallouli.dev/assets/Aymen_Jallouli_CV_EN.pdf)**
+**[Portfolio](https://aymenjallouli.dev)** &nbsp;·&nbsp; **[CV](https://aymenjallouli.dev/assets/Aymen_Jallouli_CV_EN.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/aymen-jallouli-713534254/)** &nbsp;·&nbsp; **[Email](mailto:jallouliaymen97@gmail.com)**
 
-<a href="https://aymenjallouli.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/ring-still.webp"><img src="./assets/ring-3d.webp" alt="A turning 3D ring of screens showing my projects" width="100%"></picture></a>
+### My own products
 
-## Products
+| | | |
+|:--|:--|:--|
+| **[Pipeluma](https://pipeluma.com)** | Finds companies with a reason to buy from you, names the person who decides and drafts the first email. Open beta. | Next.js, Hono, PostgreSQL, Docker |
+| **[SharkTankAtlas](https://sharktankatlas.com)** | Searchable database of 6,800+ TV pitches from 12 shows, in English and Arabic. Independent of the shows. | Next.js, TypeScript, PostgreSQL |
+| **[Jobfinder](https://github.com/Aymenjallouli/jobfinder)** | Open source. Scores fresh job posts against your CV and saves a draft email. You press send. | Node.js, Docker, Claude |
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://pipeluma.com"><img src="./assets/pipeluma.webp" alt="Pipeluma home page" width="100%"></a>
-<h3><a href="https://pipeluma.com">Pipeluma</a></h3>
-<p>My own SaaS, in open beta. It finds companies with a recent reason to buy, checks the decision maker's email address and drafts the first message.</p>
-<sub>Next.js, Hono, PostgreSQL, Docker</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Aymenjallouli/jobfinder"><img src="./assets/jobfinder.webp" alt="Jobfinder inbox with scored job posts" width="100%"></a>
-<h3><a href="https://github.com/Aymenjallouli/jobfinder">Jobfinder</a></h3>
-<p>Open source and self-hosted. It scores fresh job posts against your CV and saves a draft email. You press send.</p>
-<sub>Node.js, Docker, Claude or any OpenAI-compatible API</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://li-fe.ai/en"><img src="./assets/life-ai.webp" alt="li-fe.ai home page" width="100%"></a>
-<h3><a href="https://li-fe.ai/en">li-fe.ai</a></h3>
-<p>Live video conversations with AI life advisers who remember earlier sessions. A Persohap GmbH product.</p>
-<sub>React, FastAPI, PostgreSQL, AWS</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://persohap.com/en"><img src="./assets/persohap.webp" alt="Persohap home page" width="100%"></a>
-<h3><a href="https://persohap.com/en">Persohap</a></h3>
-<p>An AI platform for recruiting, onboarding, learning and performance reviews, with live avatar interviews.</p>
-<sub>React, Next.js, FastAPI, AWS</sub>
-</td>
-</tr>
-</table>
+### Products I work on
 
-## Client work
+| | | |
+|:--|:--|:--|
+| **[li-fe.ai](https://li-fe.ai/en)** | Live video conversations with AI life advisers who remember earlier sessions. | React, FastAPI, PostgreSQL, AWS |
+| **[Persohap](https://persohap.com/en)** | AI platform for recruiting, onboarding, learning and performance reviews. | React, Next.js, FastAPI, AWS |
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://arcadibatiment.com"><img src="./assets/arcadi.webp" alt="ARCADI BÂTIMENT home page" width="100%"></a>
-<h3><a href="https://arcadibatiment.com">ARCADI BÂTIMENT</a></h3>
-<p>Bilingual site for a structural engineering firm near Paris.</p>
-<sub>Astro, TypeScript, GSAP, MapLibre</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://aziz-souai.vercel.app"><img src="./assets/aziz-souai.webp" alt="Aziz Souai portfolio home page" width="100%"></a>
-<h3><a href="https://aziz-souai.vercel.app">Aziz Souai</a></h3>
-<p>Filmmaker's portfolio with a 3D camera and a wall of films.</p>
-<sub>Three.js, WebGL, JavaScript</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://mlika-rental.vercel.app"><img src="./assets/mlika.webp" alt="Mlik'A car rental home page" width="100%"></a>
-<h3><a href="https://mlika-rental.vercel.app">Mlik'A</a></h3>
-<p>Car rental with online booking, an AI concierge and Telegram alerts for the owner.</p>
-<sub>Next.js, TypeScript, Tailwind CSS</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://zontes-site.vercel.app"><img src="./assets/zontes.webp" alt="Zontes 368 G product page" width="100%"></a>
-<h3><a href="https://zontes-site.vercel.app">Zontes 368 G Tunisia</a></h3>
-<p>Scooter showcase with a colour picker, 360° gallery and engine sound.</p>
-<sub>React, TypeScript, Vite</sub>
-</td>
-</tr>
-</table>
+### Client work
 
-## What I work with
+| | | |
+|:--|:--|:--|
+| **[ARCADI BÂTIMENT](https://arcadibatiment.com)** | Bilingual website for a structural engineering firm. | Astro, TypeScript, GSAP |
+| **[Aziz Souai](https://aziz-souai.vercel.app)** | Filmmaker's portfolio with a 3D camera and a wall of films. | Three.js, WebGL |
+| **[Mlik'A](https://mlika-rental.vercel.app)** | Car rental with online booking and an AI concierge. | Next.js, TypeScript |
+| **[Zontes 368 G](https://zontes-site.vercel.app)** | Scooter showcase with a 360° gallery and engine sound. | React, TypeScript |
+
+### Toolkit
 
 | | |
 |:--|:--|
-| **AI** | Claude on Amazon Bedrock, RAG and vector search, agents, live avatars |
-| **Frontend** | TypeScript, React, Next.js, Tailwind CSS |
-| **Backend** | Python, FastAPI, Node.js, Spring Boot, WebSockets |
-| **Data and cloud** | PostgreSQL, MongoDB, Redis, AWS, Docker, Terraform, GitHub Actions |
+| **AI** | LLM integration, Claude on Amazon Bedrock, RAG and vector search, agents, live avatars |
+| **Interface** | TypeScript, React, Next.js, Tailwind CSS |
+| **Backend** | Python, FastAPI, Node.js, Spring Boot, PostgreSQL, Redis |
+| **Cloud** | AWS, Docker, Terraform, GitHub Actions |
 
-National engineering degree in computer science from ESPRIT, 2026. AWS Academy Cloud Foundations and Apollo Graph Developer Professional certified.
-
-**Have a project or a role in mind?** [Write to me](mailto:jallouliaymen97@gmail.com) or [see the full portfolio](https://aymenjallouli.dev).
+<sub>National engineering degree in computer science, ESPRIT, 2026 · AWS Academy Cloud Foundations · Apollo Graph Developer Professional</sub>
