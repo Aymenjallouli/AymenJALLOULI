@@ -1,4 +1,4 @@
-<a href="https://aymenjallouli.dev"><img src="./assets/banner.svg" alt="Aymen Jallouli, AI Software Engineer. AI products, built end to end." width="100%"></a>
+<a href="https://aymenjallouli.dev"><img src="./assets/header.svg" alt="Aymen Jallouli, AI Software Engineer. AI products, built end to end." width="100%"></a>
 
 I build AI products, from the interface to the cloud. I work fully remote with a product team in Berlin, and in my own time I design and launch my own products.
 
