@@ -1,6 +1,6 @@
-<a href="https://aymenjallouli.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/name-still.webp"><img src="./assets/name-3d.webp" alt="Aymen Jallouli in 3D letters. Full Stack AI Engineer. I put AI into real products." width="100%"></picture></a>
+<a href="https://aymenjallouli.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/name-still.webp"><img src="./assets/name-3d.webp" alt="Aymen Jallouli in 3D letters. AI Software Engineer. I put AI into real products." width="100%"></picture></a>
 
-I'm a full stack engineer in Tunisia. I work with a product team in Berlin on AI products, build my own SaaS, [Pipeluma](https://pipeluma.com), and take on freelance projects.
+I'm an AI software engineer in Tunisia. I work with a product team in Berlin on AI products, build my own SaaS, [Pipeluma](https://pipeluma.com), and take on freelance projects.
 
 **[Portfolio](https://aymenjallouli.dev)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/aymen-jallouli-713534254/)** &nbsp;·&nbsp; **[Email](mailto:aymen.jallouli@esprit.tn)** &nbsp;·&nbsp; **[CV (PDF)](https://aymenjallouli.dev/assets/Aymen_Jallouli_CV_EN.pdf)**
 
@@ -81,6 +81,6 @@ I'm a full stack engineer in Tunisia. I work with a product team in Berlin on AI
 | **Backend** | Python, FastAPI, Node.js, Spring Boot, WebSockets |
 | **Data and cloud** | PostgreSQL, MongoDB, Redis, AWS, Docker, Terraform, GitHub Actions |
 
-Software engineering degree from ESPRIT, 2026. AWS Academy Cloud Foundations and Apollo Graph Developer Professional certified.
+National engineering degree in computer science from ESPRIT, 2026. AWS Academy Cloud Foundations and Apollo Graph Developer Professional certified.
 
 **Have a project or a role in mind?** [Write to me](mailto:aymen.jallouli@esprit.tn) or [see the full portfolio](https://aymenjallouli.dev).
